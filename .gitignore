@@ -1,7 +1,16 @@
-/out/production/liparibank-broken-day5/.gitkeep
-/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst
-/.idea/encodings.xml
-/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst
-/liparibank.db
-/.idea/misc.xml
-/.idea/workspace.xml
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.idea/
+*.iml
+.vscode/
+
+# ── Build output ──────────────────────────────────────────────────────────────
+out/
+target/
+
+# ── Database ──────────────────────────────────────────────────────────────────
+*.db
+*.sqlite
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
