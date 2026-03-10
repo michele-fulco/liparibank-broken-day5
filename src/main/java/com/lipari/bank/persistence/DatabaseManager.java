@@ -18,7 +18,7 @@ public class DatabaseManager {
     private static final String URL      = "jdbc:h2:./liparibank_db";
     private static final String USER     = "sa";
     private static final String PASSWORD = "";
-
+//test
     private DatabaseManager() {}
 
     public static Connection getConnection() throws SQLException {
