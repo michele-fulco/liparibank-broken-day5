@@ -15,7 +15,7 @@ import java.sql.*;
 public class DatabaseManager {
 
     // BUG #3: percorso assoluto hard-coded — non funziona su altri sistemi!
-    private static final String URL      = "jdbc:h2:/home/mario.rossi/projects/liparibank/liparibank_db";
+    private static final String URL      = "jdbc:h2:./liparibank_db";
     private static final String USER     = "sa";
     private static final String PASSWORD = "";
 
